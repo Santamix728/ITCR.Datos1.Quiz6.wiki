@@ -7,3 +7,5 @@ Consiste en la implementación de la estructura de un árbol binario en python c
 
 Link al análisis hecho por SonarCloud
 ([Análisis](https://sonarcloud.io/dashboard?id=Santamix728_ITCR.Datos1.Quiz6))
+
+No logré hacer las pruebas unitarias, pasé todo el tiempo tratando, vi alrededor de 100 videos y no pude :(
